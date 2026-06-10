@@ -3,14 +3,14 @@ project:
   output-dir: docs
 
 website:
-  description: "SKwon Health Data Science Blog"
-  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
-  title: "SKwon_blog"
+  description: "Skwon_blog"
+  site-url: https://SKwon2026.github.io/SKwon_blog # you must change this appropriately for RSS feeds to work properly
+  title: "Skwon Health Data Science Blog"
   navbar:
     right:
       - about.qmd
       - icon: github
-        href: https://github.com/
+        href: https://github.com/SKwon2026
       - icon: bluesky
         href: https://bsky.app/
 format:
